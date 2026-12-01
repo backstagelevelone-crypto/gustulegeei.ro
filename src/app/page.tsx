@@ -1,7 +1,9 @@
 "use client";
 
 import {ShoppingBag,Truck,ShieldCheck,HeartHandshake,ArrowRight,ChevronRight} from "lucide-react";
-import Navbar from "@/components/Navbar";\nimport Link from "next/link";\nimport {getProductSlug} from "@/lib/product-slug";
+import Navbar from "@/components/Navbar";
+import Link from "next/link";
+import {getProductSlug} from "@/lib/product-slug";
 import {useProductCatalog} from "@/lib/useProductCatalog";
 import {useCart} from "@/context/CartContext";
 
