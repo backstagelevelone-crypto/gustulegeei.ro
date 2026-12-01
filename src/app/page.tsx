@@ -1,7 +1,7 @@
 "use client";
 
 import {ShoppingBag,Truck,ShieldCheck,HeartHandshake,ArrowRight,ChevronRight} from "lucide-react";
-import Navbar from "@/components/Navbar";
+import Navbar from "@/components/Navbar";\nimport Link from "next/link";\nimport {getProductSlug} from "@/lib/product-slug";
 import {useProductCatalog} from "@/lib/useProductCatalog";
 import {useCart} from "@/context/CartContext";
 
@@ -45,7 +45,7 @@ export default function Home(){
 
    <section id="produse" className="section">
     <div className="container"><div className="section-head"><div><div className="kicker">Produse</div><h2>Preferatele Greciei.</h2></div><p>Selecție inițială de 20 de produse propuse. Prețurile, gramajele, brandurile și fotografiile sunt orientative până la confirmarea furnizorului.</p></div>
-     <div className="products">{catalog.map(p=><article className="product" key={p.id}><img className="product-img" src={p.image} alt={p.name}/><div className="product-body"><div className="product-cat">{p.category}</div><h3>{p.name}</h3><p>{p.description}</p><div className="price">{p.price}</div><button className="product-btn" onClick={()=>add(p.id)}>Adaugă în coș</button></div></article>)}</div>
+     <div className="products">{catalog.map(p=><article className="product" key={p.id}><Link href={`/produs/${getProductSlug(p)}`} aria-label={`Vezi ${p.name}`}><img className="product-img" src={p.image} alt={p.name}/></Link><div className="product-body"><div className="product-cat">{p.category}</div><h3><Link href={`/produs/${getProductSlug(p)}`}>{p.name}</Link></h3><p>{p.description}</p><div className="price">{p.price}</div><Link className="product-details-link" href={`/produs/${getProductSlug(p)}`}>Vezi detalii produs →</Link><button className="product-btn" onClick={()=>add(p.id)}>Adaugă în coș</button></div></article>)}</div>
     </div>
    </section>
 
