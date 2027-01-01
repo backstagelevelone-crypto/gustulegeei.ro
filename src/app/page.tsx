@@ -75,7 +75,7 @@ export default function Home(){
     <a href="/anpc-si-sal">ANPC / soluționarea litigiilor</a>
   </p></div>
 </div>
-<div className="footer-bottom">© 2026 gustulegeei.ro · Proiect fondat de <a href="https://cosram.ro/" target="_blank" rel="noopener noreferrer">COSRAM AUTO SRL</a> · Toate drepturile rezervate. · <a href="/livrare-si-plata">Livrare și plată</a> · <a href="/politica-cookies">Cookies</a></div>
+<div className="footer-bottom">© 2027 gustulegeei.ro · Proiect fondat de <a href="https://cosram.ro/" target="_blank" rel="noopener noreferrer">COSRAM AUTO SRL</a> · Toate drepturile rezervate. · <a href="/livrare-si-plata">Livrare și plată</a> · <a href="/politica-cookies">Cookies</a></div>
 </div></footer>
   <a className="cart" href="/cos" aria-label={`Deschide coșul cu ${count} produse`}><ShoppingBag/><span className="cart-count">{count}</span></a>
  </>
